@@ -1,0 +1,12 @@
+{
+  "name": "healaura-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An offline-first healthcare education platform built with vanilla JavaScript.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "test": "node --test"
+  }
+}
